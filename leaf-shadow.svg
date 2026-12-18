@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 420">
+<defs><path id="leaf" d="M0 0Q15-23 51-20Q36 3 0 0Z"/></defs>
+<g fill="#314e60">
+<path d="M-20 1Q120 44 259 237Q288 275 304 328" fill="none" stroke="#314e60" stroke-width="4" stroke-linecap="round"/>
+<use href="#leaf" transform="translate(48 32) rotate(-35) scale(1.46)"/>
+<use href="#leaf" transform="translate(64 45) rotate(165) scale(1.55)"/>
+<use href="#leaf" transform="translate(98 72) rotate(-34) scale(1.8)"/>
+<use href="#leaf" transform="translate(113 87) rotate(154) scale(1.52)"/>
+<use href="#leaf" transform="translate(138 108) rotate(-23) scale(1.62)"/>
+<use href="#leaf" transform="translate(154 125) rotate(149) scale(1.85)"/>
+<use href="#leaf" transform="translate(174 145) rotate(-14) scale(1.55)"/>
+<use href="#leaf" transform="translate(192 164) rotate(145) scale(1.51)"/>
+<use href="#leaf" transform="translate(209 181) rotate(-8) scale(1.44)"/>
+<use href="#leaf" transform="translate(225 200) rotate(134) scale(1.48)"/>
+<use href="#leaf" transform="translate(242 220) rotate(4) scale(1.16)"/>
+<use href="#leaf" transform="translate(254 237) rotate(125) scale(1.15)"/>
+<use href="#leaf" transform="translate(271 261) rotate(22) scale(1.02)"/>
+<use href="#leaf" transform="translate(283 282) rotate(116) scale(.93)"/>
+<use href="#leaf" transform="translate(296 309) rotate(46) scale(.75)"/>
+</g></svg>
